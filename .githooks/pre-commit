@@ -1,0 +1,21 @@
+#!/bin/sh
+# Hook de pre-commit versionado (ver seção "Proteção de commits" no README).
+# Roda PHP-CS-Fixer (dry-run) + PHPStan antes de aceitar o commit.
+
+echo "Executando verificações antes do commit..."
+
+if ! command -v composer >/dev/null 2>&1; then
+    echo "ERRO: Composer não encontrado. Instale o Composer antes de realizar commits."
+    exit 1
+fi
+
+composer check
+STATUS=$?
+
+if [ "$STATUS" -ne 0 ]; then
+    echo "Commit bloqueado: corrija os problemas apontados e tente novamente."
+    exit "$STATUS"
+fi
+
+echo "Verificações concluídas. Commit autorizado."
+exit 0
