@@ -1,9 +1,7 @@
 # Ambiente de Desenvolvimento PHP — Avaliação ES
 
-Projeto demonstrativo para a atividade **Preparação de ambiente de
-desenvolvimento**. Reúne ferramentas para instalar dependências,
-padronizar o código, analisar possíveis problemas e impedir commits
-quando as verificações falharem.
+Projeto para a atividade **Ambiente de
+desenvolvimento**. 
 
 ## 1. Ferramentas utilizadas
 
