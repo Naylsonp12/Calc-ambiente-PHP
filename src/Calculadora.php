@@ -13,6 +13,16 @@ final class Calculadora
         return $primeiroValor + $segundoValor;
     }
 
+    public function subtrair(float $primeiroValor, float $segundoValor): float
+    {
+        return $primeiroValor - $segundoValor;
+    }
+
+    public function multiplicar(float $primeiroValor, float $segundoValor): float
+    {
+        return $primeiroValor * $segundoValor;
+    }
+
     public function dividir(float $dividendo, float $divisor): float
     {
         if ($divisor === 0.0) {
